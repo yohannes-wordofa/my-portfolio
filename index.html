@@ -107,37 +107,45 @@
   </nav>
 
   <section class="hero" id="about">
-    <div class="hero-left">
-      <img src="profile.jpg.jpeg" alt="Yohannes Wordofa" class="profile-pic">
-      <h1>technology that builds real solutions</h1>
-      <p class="subtitle">
-        IT Technician based in Valais, Switzerland. Transitioning into modern web development, automation, and AI-assisted systems.
-      </p>
-      <button class="btn" onclick="showContact()">View Contact & Status &nbsp; →</button>
-      <p id="status-msg"></p>
-    </div>
-
-    <div class="hero-right" id="skills">
-      <div class="info-panel">
-        <h2>Core Stack & Focus</h2>
-        <div class="skill-tag">HTML5 & CSS3</div>
-        <div class="skill-tag">JavaScript</div>
-        <div class="skill-tag">Git & GitHub</div>
-        <div class="skill-tag">IT Infrastructure</div>
-        <div class="skill-tag">AI & Automation</div>
-        <p class="subtitle" style="margin-top: 20px; margin-bottom: 0; font-size: 14px;">
-          Languages: English (Fluent), French (B1), Amharic, Tigrigna.<br>
-          Currently preparing for Powercoders Talent Bridge 2027.
+   <div class="hero-left">
+        <img src="profile.jpg.jpeg" alt="Yohannes Wordofa" class="profile-pic">
+        <h1>Technology that builds real solutions</h1>
+        <p class="subtitle">
+          IT Technician based in Valais, Switzerland. Transitioning into modern web development, automation, and AI-assisted workflows.
         </p>
+        <button class="btn" onclick="showContact()">View Contact & Status &nbsp; &rarr;</button>
+        <a href="https://linkedin.com" class="btn" target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+        <p id="status-msg"></p>
       </div>
-    </div>
-  </section>
 
-  <script>
-    function showContact() {
-      document.getElementById("status-msg").innerText = "📍 Sion, Switzerland | Available for 2027 IT & Automation opportunities.";
-    }
-  </script>
+      <div class="hero-right" id="skills">
+        <div class="info-panel">
+          <h2>Core Stack & Focus</h2>
+          <div class="skill-tag">HTML5 & CSS3</div>
+          <div class="skill-tag">JavaScript</div>
+          <div class="skill-tag">Git & GitHub</div>
+          <div class="skill-tag">IT Infrastructure</div>
+          <div class="skill-tag">AI & Automation</div>
+          <p class="subtitle" style="margin-top: 20px; margin-bottom: 0; font-size: 14px;">
+            Languages: English (Fluent), French (B1), Amharic, Tigrigna.<br>
+            Currently preparing for Powercoders Talent Bridge 2027.
+          </p>
+        </div>
+      </div>
+    </section>
 
-</body>
+    <script>
+      function showContact() {
+        document.getElementById("status-msg").innerText = "📍 Sion, Switzerland | Available for 2027 IT & Automation opportunities";
+      }
+    </script>
+
+    <footer>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+    </footer>
+  </body>
 </html>
